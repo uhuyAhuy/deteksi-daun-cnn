@@ -1,0 +1,11 @@
+.stApp {
+    background-color: #081c15;
+}
+
+h1,h2,h3 {
+    color: #95d5b2;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #1b4332;
+}
